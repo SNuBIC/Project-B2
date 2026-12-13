@@ -46,3 +46,17 @@ primaryClass={physics.plasm-ph},
 url={https://arxiv.org/abs/2511.22440}, 
 }
 ```
+- Yanick Kiechle, Christiane Helzel, An Active Flux Method for Maxwell's equations, arXiv preprint, 2026, [arXiv:2611.03471v1](https://arxiv.org/abs/2611.03471v1). [Reproducibility repository](https://github.com/Yanick412/ActiveFlux_Maxwells_reproducibility)
+
+```
+@misc{kiechle2026maxwell,
+title = {An {Active Flux} Method for {Maxwell}'s equations},
+author = {Yanick Kiechle and Christiane Helzel},
+year = {2026},
+eprint = {2611.03471},
+archivePrefix = {arXiv},
+primaryClass = {math.NA},
+doi = {10.48550/arXiv.2611.03471},
+url = {https://arxiv.org/abs/2611.03471v1},
+}
+```
